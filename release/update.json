@@ -1,14 +1,22 @@
 {
-  "versionCode": 24,
-  "versionName": "1.0.9.6.4",
-  "apkUrl": "https://github.com/ZhangLucky-hash/Lucky-photo-releases/releases/download/v1.0.9.6.4/LuckyPhoto-v1.0.9.6.4.apk",
+  "versionCode": 25,
+  "versionName": "1.0.9.6.5",
+  "apkUrl": "https://github.com/ZhangLucky-hash/Lucky-photo-releases/releases/download/v1.0.9.6.5/LuckyPhoto-v1.0.9.6.5.apk",
   "changelog": [
-    "补全「取消收藏」向 OPPO 相册的强力反向同步：系统 MediaStore.createFavoriteRequest(..., false) + MediaScanner/notifyChange + Shizuku 跨进程同步三层对齐，并在个人收藏与同步设置中保留「立即手动同步」",
-    "修复 Android 11+「未检测到 Shizuku」问题：补充 <queries> 包可见性与 API_V23 权限声明，支持在「我的」与同步设置中一键弹出 Shizuku 授权并实时刷新连接状态",
-    "恢复应用自身深色主题（补充 values-night 深色窗口主题、同步系统栏浅/深色图标，并将桌面暗色图标切换移至 onStop 后台时机，避免与前台深色模式冲突）"
+    "彻底修复 Shizuku 运行状态识别错误：在 AndroidManifest 显式声明 rikka.shizuku.ShizukuProvider 并主动请求 Binder，解决 Shizuku 运行中仍提示「服务未启动」及无法弹出授权框的问题",
+    "强化双向收藏/取消收藏同步：消除手动同步与 MediaStore 重载的竞态，修复在 OPPO 相册重新收藏被本地排除集拦截及取消收藏状态遗漏，确保任一方收藏或取消收藏另一方均准确同步"
   ],
-  "sha256": "21b0a66a2a2ee493dc327586942919cbe5ac998847c73688b349a3917d169337",
+  "sha256": "782c2e141558c9e900796eefd8f0578424fb886d64f40de66799a581d80a740b",
   "history": [
+    {
+      "versionCode": 25,
+      "versionName": "1.0.9.6.5",
+      "releaseDate": "2026-12-17",
+      "changelog": [
+        "彻底修复 Shizuku 运行状态识别错误：在 AndroidManifest 显式声明 rikka.shizuku.ShizukuProvider 并主动请求 Binder，解决 Shizuku 运行中仍提示「服务未启动」及无法弹出授权框的问题",
+        "强化双向收藏/取消收藏同步：消除手动同步与 MediaStore 重载的竞态，修复在 OPPO 相册重新收藏被本地排除集拦截及取消收藏状态遗漏，确保任一方收藏或取消收藏另一方均准确同步"
+      ]
+    },
     {
       "versionCode": 24,
       "versionName": "1.0.9.6.4",
