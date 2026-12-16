@@ -1,13 +1,24 @@
 {
-  "versionCode": 26,
-  "versionName": "1.0.9.6.6",
-  "apkUrl": "https://github.com/ZhangLucky-hash/Lucky-photo-releases/releases/download/v1.0.9.6.6/LuckyPhoto-v1.0.9.6.6.apk",
+  "versionCode": 27,
+  "versionName": "1.0.9.6.7",
+  "apkUrl": "https://github.com/ZhangLucky-hash/Lucky-photo-releases/releases/download/v1.0.9.6.7/LuckyPhoto-v1.0.9.6.7.apk",
   "changelog": [
-    "重构「取消收藏」四路并行反向同步链：系统 MediaStore.createFavoriteRequest(..., false) + MediaScanner/notifyChange 刷新 + Shizuku 动态探测 OPPO/ColorOS 相册 Provider 并更新 local_media 与清理收藏索引 + 12 秒防回弹保护窗口（严禁误删用户原图）",
-    "在影像网格与个人收藏网格的图片缩略图左上角新增「双端收藏已同步」精致双环圆圈角标（本地待同步显示空心环，双端同步完成点亮蓝白双环，多选模式下自动让位）"
+    "彻底修复收藏/取消收藏时的 ANR 卡死：将 Shizuku Binder IPC 从主线程 onServiceConnected 彻底迁出至 Dispatchers.IO，合并单次 shell 批处理，加入 3 秒硬超时熔断（超时立即强杀子进程）与 Mutex 互斥锁 + 点击防抖",
+    "在「OPPO 收藏同步目录设置」新增「停用 Shizuku 同步」开关/按钮与「在 Shizuku 中管理授权」直达入口，随时可切回纯标准 MediaStore 模式或跳转 Shizuku 管理授权",
+    "强化 OPPO 相册取消收藏反向同步：后台异步执行 MediaStore 取消收藏、OPPO 私有 Provider / local_media（及可用时 gallery.db）更新与媒体扫描广播，保留 12 秒防回弹保护且严禁删除原图"
   ],
-  "sha256": "7686d2b7e814e9b6e809cdd6610cf9e1b2364ffe5b0f0343db5c2a12f71043c1",
+  "sha256": "a09599c295a2b021cd4ff57773c70d424ebcf6f413cb9c9058594d70f203cd92",
   "history": [
+    {
+      "versionCode": 27,
+      "versionName": "1.0.9.6.7",
+      "releaseDate": "2026-12-17",
+      "changelog": [
+        "彻底修复收藏/取消收藏时的 ANR 卡死：将 Shizuku Binder IPC 从主线程 onServiceConnected 彻底迁出至 Dispatchers.IO，合并单次 shell 批处理，加入 3 秒硬超时熔断（超时立即强杀子进程）与 Mutex 互斥锁 + 点击防抖",
+        "在「OPPO 收藏同步目录设置」新增「停用 Shizuku 同步」开关/按钮与「在 Shizuku 中管理授权」直达入口，随时可切回纯标准 MediaStore 模式或跳转 Shizuku 管理授权",
+        "强化 OPPO 相册取消收藏反向同步：后台异步执行 MediaStore 取消收藏、OPPO 私有 Provider / local_media（及可用时 gallery.db）更新与媒体扫描广播，保留 12 秒防回弹保护且严禁删除原图"
+      ]
+    },
     {
       "versionCode": 26,
       "versionName": "1.0.9.6.6",
