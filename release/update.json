@@ -1,13 +1,22 @@
 {
-  "versionCode": 25,
-  "versionName": "1.0.9.6.5",
-  "apkUrl": "https://github.com/ZhangLucky-hash/Lucky-photo-releases/releases/download/v1.0.9.6.5/LuckyPhoto-v1.0.9.6.5.apk",
+  "versionCode": 26,
+  "versionName": "1.0.9.6.6",
+  "apkUrl": "https://github.com/ZhangLucky-hash/Lucky-photo-releases/releases/download/v1.0.9.6.6/LuckyPhoto-v1.0.9.6.6.apk",
   "changelog": [
-    "彻底修复 Shizuku 运行状态识别错误：在 AndroidManifest 显式声明 rikka.shizuku.ShizukuProvider 并主动请求 Binder，解决 Shizuku 运行中仍提示「服务未启动」及无法弹出授权框的问题",
-    "强化双向收藏/取消收藏同步：消除手动同步与 MediaStore 重载的竞态，修复在 OPPO 相册重新收藏被本地排除集拦截及取消收藏状态遗漏，确保任一方收藏或取消收藏另一方均准确同步"
+    "重构「取消收藏」四路并行反向同步链：系统 MediaStore.createFavoriteRequest(..., false) + MediaScanner/notifyChange 刷新 + Shizuku 动态探测 OPPO/ColorOS 相册 Provider 并更新 local_media 与清理收藏索引 + 12 秒防回弹保护窗口（严禁误删用户原图）",
+    "在影像网格与个人收藏网格的图片缩略图左上角新增「双端收藏已同步」精致双环圆圈角标（本地待同步显示空心环，双端同步完成点亮蓝白双环，多选模式下自动让位）"
   ],
-  "sha256": "782c2e141558c9e900796eefd8f0578424fb886d64f40de66799a581d80a740b",
+  "sha256": "7686d2b7e814e9b6e809cdd6610cf9e1b2364ffe5b0f0343db5c2a12f71043c1",
   "history": [
+    {
+      "versionCode": 26,
+      "versionName": "1.0.9.6.6",
+      "releaseDate": "2026-12-17",
+      "changelog": [
+        "重构「取消收藏」四路并行反向同步链：系统 MediaStore.createFavoriteRequest(..., false) + MediaScanner/notifyChange 刷新 + Shizuku 动态探测 OPPO/ColorOS 相册 Provider 并更新 local_media 与清理收藏索引 + 12 秒防回弹保护窗口（严禁误删用户原图）",
+        "在影像网格与个人收藏网格的图片缩略图左上角新增「双端收藏已同步」精致双环圆圈角标（本地待同步显示空心环，双端同步完成点亮蓝白双环，多选模式下自动让位）"
+      ]
+    },
     {
       "versionCode": 25,
       "versionName": "1.0.9.6.5",
