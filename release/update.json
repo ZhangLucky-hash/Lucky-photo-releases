@@ -1,0 +1,11 @@
+{
+  "versionCode": 20,
+  "versionName": "1.0.9.6",
+  "apkUrl": "https://github.com/ZhangLucky-hash/Lucky-photo-releases/releases/download/v1.0.9.6/LuckyPhoto-v1.0.9.6.apk",
+  "changelog": [
+    "新增应用内联网自动检查更新、下载进度展示与 SHA-256 完整性校验",
+    "支持 Android 8.0+ 安装未知应用权限引导与 FileProvider 唤起系统安装器",
+    "保持原有 Material 3 视觉风格与高刷流畅交互体验"
+  ],
+  "sha256": "34aa951bb7485a0f4133edcfce6cfd561ef2ae4c2472f46caad877cb69fe6f60"
+}
