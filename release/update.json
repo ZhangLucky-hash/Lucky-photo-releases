@@ -1,14 +1,24 @@
 {
-  "versionCode": 27,
-  "versionName": "1.0.9.6.7",
-  "apkUrl": "https://github.com/ZhangLucky-hash/Lucky-photo-releases/releases/download/v1.0.9.6.7/LuckyPhoto-v1.0.9.6.7.apk",
+  "versionCode": 28,
+  "versionName": "1.0.9.6.8",
+  "apkUrl": "https://github.com/ZhangLucky-hash/Lucky-photo-releases/releases/download/v1.0.9.6.8/LuckyPhoto-v1.0.9.6.8.apk",
   "changelog": [
-    "彻底修复收藏/取消收藏时的 ANR 卡死：将 Shizuku Binder IPC 从主线程 onServiceConnected 彻底迁出至 Dispatchers.IO，合并单次 shell 批处理，加入 3 秒硬超时熔断（超时立即强杀子进程）与 Mutex 互斥锁 + 点击防抖",
-    "在「OPPO 收藏同步目录设置」新增「停用 Shizuku 同步」开关/按钮与「在 Shizuku 中管理授权」直达入口，随时可切回纯标准 MediaStore 模式或跳转 Shizuku 管理授权",
-    "强化 OPPO 相册取消收藏反向同步：后台异步执行 MediaStore 取消收藏、OPPO 私有 Provider / local_media（及可用时 gallery.db）更新与媒体扫描广播，保留 12 秒防回弹保护且严禁删除原图"
+    "再次强化「取消收藏」反向同步（30 秒防回弹保护窗口 + 异步互斥锁/防抖 + 3 秒硬超时熔断），并新增「同步 Google 相册」功能（合集页个人收藏卡片与同步设置均支持开关与手动同步）",
+    "修图模式升级「三维树二维码 + 莫奈配色」：自动提取当前照片主色调映射睡莲蓝紫/日出暖橙/银杏金黄/樱花粉雾/吉维尼青绿 5 套莫奈色盘，支持 2.5D 等距体素立体树与高清二维码自由切换并保存卡片",
+    "扫码升级为 CameraX + ML Kit 本地离线识码（命中暂停防重复、支持相册选图识别），扫到配方码弹出 Material 3 立体树预览弹窗，关闭后自动直达修图套用预设"
   ],
-  "sha256": "a09599c295a2b021cd4ff57773c70d424ebcf6f413cb9c9058594d70f203cd92",
+  "sha256": "5cfa27333d17fea1241afdabf7efc3fda901ae17f15473598f2a1d6026ea6d5e",
   "history": [
+    {
+      "versionCode": 28,
+      "versionName": "1.0.9.6.8",
+      "releaseDate": "2026-12-17",
+      "changelog": [
+        "再次强化「取消收藏」反向同步（30 秒防回弹保护窗口 + 异步互斥锁/防抖 + 3 秒硬超时熔断），并新增「同步 Google 相册」功能（合集页个人收藏卡片与同步设置均支持开关与手动同步）",
+        "修图模式升级「三维树二维码 + 莫奈配色」：自动提取当前照片主色调映射睡莲蓝紫/日出暖橙/银杏金黄/樱花粉雾/吉维尼青绿 5 套莫奈色盘，支持 2.5D 等距体素立体树与高清二维码自由切换并保存卡片",
+        "扫码升级为 CameraX + ML Kit 本地离线识码（命中暂停防重复、支持相册选图识别），扫到配方码弹出 Material 3 立体树预览弹窗，关闭后自动直达修图套用预设"
+      ]
+    },
     {
       "versionCode": 27,
       "versionName": "1.0.9.6.7",
