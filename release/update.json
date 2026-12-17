@@ -1,13 +1,22 @@
 {
-  "versionCode": 35,
-  "versionName": "1.0.9.7.4",
-  "apkUrl": "https://github.com/ZhangLucky-hash/Lucky-photo-releases/releases/download/v1.0.9.7.4/LuckyPhoto-v1.0.9.7.4.apk",
+  "versionCode": 36,
+  "versionName": "1.0.9.7.5",
+  "apkUrl": "https://github.com/ZhangLucky-hash/Lucky-photo-releases/releases/download/v1.0.9.7.5/LuckyPhoto-v1.0.9.7.5.apk",
   "changelog": [
-    "修复 OTA 检查更新偶发「安装包 SHA-256 校验失败」问题：客户端新增下载完整性（Content-Length 字节数）强校验与防缓存请求头（Cache-Control: no-cache, no-store），清晰区分「网络下载不完整/截断」与「SHA-256 哈希不匹配」并展示期望/实际哈希前缀；发布侧改用独立版本文件名并严格执行「先传完 Release APK 并验签，再推送 update.json」原子发布顺序，彻底消除同 URL 覆盖与 CDN 缓存错配",
-    "完整包含「创作工坊」顶部「扫码修图」快捷入口与「3D 立体树与底图融合二维码」专属卡片（内置「生成 3D 树与融合二维码」及「扫码识别直达修图」双按钮）、万能内容二维码、底图融合同图片/同色系、树形与花草滑块、LPR2 无损定阶及既有全部收藏同步/防卡顿/夸克网盘更新兜底保护"
+    "完善万能内容二维码「图片分享」扫码结果弹窗：新增「下载图片」按钮与加载进度状态，支持将离线内嵌图片（无损 PNG）或图片直链 URL 在 Dispatchers.IO 后台安全下载并写入系统相册（MediaStore Pictures/LuckyPhoto，自动刷新图库立即可见），同时保留「复制链接 / 复制内容」与「查看原图」辅助操作，失败时清晰提示且不闪退",
+    "完整同步 v1.0.9.7.4 的 OTA 下载完整性校验与防缓存修复、创作工坊「扫码修图」与「3D 立体树与底图融合二维码」专属入口卡片、LPR2 无损定阶、3D 舒展立体树与花草微凸起、底图融合同图片/同色系、双向/反向收藏同步、仅限底栏第 4 项与退出应用的预测性返回动画及检查更新失败夸克网盘兜底"
   ],
-  "sha256": "8ab691db66790bbfec4a8581c539c32ae8f999b3eeab094a5ceed724f67630f1",
+  "sha256": "b02f40b87c9cbba1fd95954c73983610feeedcbcb584532a3cbeb50f78140680",
   "history": [
+    {
+      "versionCode": 36,
+      "versionName": "1.0.9.7.5",
+      "releaseDate": "2026-12-18",
+      "changelog": [
+        "完善万能内容二维码「图片分享」扫码结果弹窗：新增「下载图片」按钮与加载进度状态，支持将离线内嵌图片（无损 PNG）或图片直链 URL 在 Dispatchers.IO 后台安全下载并写入系统相册（MediaStore Pictures/LuckyPhoto，自动刷新图库立即可见），同时保留「复制链接 / 复制内容」与「查看原图」辅助操作，失败时清晰提示且不闪退",
+        "完整同步 v1.0.9.7.4 的 OTA 下载完整性校验与防缓存修复、创作工坊「扫码修图」与「3D 立体树与底图融合二维码」专属入口卡片、LPR2 无损定阶、3D 舒展立体树与花草微凸起、底图融合同图片/同色系、双向/反向收藏同步、仅限底栏第 4 项与退出应用的预测性返回动画及检查更新失败夸克网盘兜底"
+      ]
+    },
     {
       "versionCode": 35,
       "versionName": "1.0.9.7.4",
