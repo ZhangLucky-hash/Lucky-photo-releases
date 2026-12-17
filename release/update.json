@@ -1,15 +1,24 @@
 {
-  "versionCode": 37,
-  "versionName": "1.0.9.7.6",
-  "apkUrl": "https://github.com/ZhangLucky-hash/Lucky-photo-releases/releases/download/v1.0.9.7.6/LuckyPhoto-v1.0.9.7.6.apk",
+  "versionCode": 38,
+  "versionName": "1.0.9.7.7",
+  "apkUrl": "https://github.com/ZhangLucky-hash/Lucky-photo-releases/releases/download/v1.0.9.7.7/LuckyPhoto-v1.0.9.7.7.apk",
   "changelog": [
-    "合规优化与页面完善：将应用内 UI 文案中明确出现的商标词统一中性化为「65:24 宽幅电影胶片」（保留原有宽幅反转与快门玩法）；在「我的 → 历史版本更新日志」下方新增「开源与闭源合规说明」与「致谢 NeoLinks Photo（Wave浪花 / 抖音号：nubiauptao）」专栏卡片",
-    "优化创作工坊「生成 3D 树与融合二维码」体验：点击后改为先弹出相册图片选择器，由用户明确选中底图后再进入编辑（取消选图则停留在创作工坊，不再默认兜底第一张图）",
-    "精简万能内容二维码：移除「图片分享」生成类型（保留网址 URL、想说的话、扩展卡片与 LPR2 无损修图预设码），扫码遇到旧版图片分享码时友好提示「当前版本已移除图片分享类型」且不误判、不闪退",
-    "完整保留 3D 舒展立体树与花草微凸起、LPR2 无损定阶、底图融合同图片/同色系、OTA 下载完整性与 SHA-256 校验修复、双向/反向收藏同步、Google 相册同步、仅限底栏第 4 项与退出应用的预测性返回动画及夸克网盘更新兜底"
+    "图片快闪新增「宽幅模式（65:24 比例）」：支持「先选图 → 65:24 宽幅前置剪裁 → 宽幅快闪」完整流程（取消剪裁安全返回），内置绿幕抠图去绿边宽幅取景框（wide_flash_frame.png），仅对导入剪裁图执行快闪切换并叠加四边柔和黑色过渡模糊渐变，画面与外框自然融合",
+    "图片快闪导出新增「Live 图」模式（与视频 MP4、动图 GIF 并列三选一）：基于标准 Google Motion Photo / Live Photo 格式（封面 JPEG + XMP MicroVideo 元数据 + 同步快门音效 MP4 流），全程 Dispatchers.IO 异步导出并写入系统相册（Pictures/LuckyPhoto），带进度提示与异常/临时文件兜底清理",
+    "完整保留创作工坊「扫码修图」与「3D 立体树与底图融合二维码」（先选图再编辑、LPR2 无损定阶、3D 舒展树与花草微凸起、底图融合同图片/同色系）、万能内容码（网址/留言/扩展卡片）、收藏双向/反向同步、Google 相册同步、仅限底栏第 4 项与退出应用的预测性返回、夸克网盘更新兜底及「我的」页合规说明与 Wave浪花致谢"
   ],
-  "sha256": "61acc2a3d3f98240c4cba3721e35c310127a6e377628532e5ab94d77e5fbb4b5",
+  "sha256": "2ca944dd4f06d3e4912c72a85ccc3a43c71b446d23bd322ff4bfca0871a9ceae",
   "history": [
+    {
+      "versionCode": 38,
+      "versionName": "1.0.9.7.7",
+      "releaseDate": "2026-12-18",
+      "changelog": [
+        "图片快闪新增「宽幅模式（65:24 比例）」：支持「先选图 → 65:24 宽幅前置剪裁 → 宽幅快闪」完整流程（取消剪裁安全返回），内置绿幕抠图去绿边宽幅取景框（wide_flash_frame.png），仅对导入剪裁图执行快闪切换并叠加四边柔和黑色过渡模糊渐变，画面与外框自然融合",
+        "图片快闪导出新增「Live 图」模式（与视频 MP4、动图 GIF 并列三选一）：基于标准 Google Motion Photo / Live Photo 格式（封面 JPEG + XMP MicroVideo 元数据 + 同步快门音效 MP4 流），全程 Dispatchers.IO 异步导出并写入系统相册（Pictures/LuckyPhoto），带进度提示与异常/临时文件兜底清理",
+        "完整保留创作工坊「扫码修图」与「3D 立体树与底图融合二维码」（先选图再编辑、LPR2 无损定阶、3D 舒展树与花草微凸起、底图融合同图片/同色系）、万能内容码（网址/留言/扩展卡片）、收藏双向/反向同步、Google 相册同步、仅限底栏第 4 项与退出应用的预测性返回、夸克网盘更新兜底及「我的」页合规说明与 Wave浪花致谢"
+      ]
+    },
     {
       "versionCode": 37,
       "versionName": "1.0.9.7.6",
