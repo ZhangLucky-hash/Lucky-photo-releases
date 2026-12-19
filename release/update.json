@@ -1,14 +1,24 @@
 {
-  "versionCode": 42,
+  "versionCode": 43,
   "versionName": "1.0.9.8.0",
-  "apkUrl": "https://github.com/ZhangLucky-hash/Lucky-photo-releases/releases/download/v1.0.9.8.0/LuckyPhoto-v1.0.9.8.0-build42.apk",
+  "apkUrl": "https://github.com/ZhangLucky-hash/Lucky-photo-releases/releases/download/v1.0.9.8.0/LuckyPhoto-v1.0.9.8.0-build43.apk",
   "changelog": [
-    "全 App 横屏折叠屏式自适应布局重做（WindowAdaptiveLayout）：横屏/宽屏自动将底部通栏导航切换为左侧固定宽度 M3 NavigationRail（影像/合集/创作/我的），7 大新模块与编辑页自动启用「左预览 + 右参数」双栏分屏，消除横屏底栏过宽与遮挡问题",
-    "正式并入 7 大纯本地离线实验模块（统一挂载于「创作工坊 → 实验室模块」）：① Live 图全链路工坊与 3/4 格连拍条；② 虚拟胶卷盒/接触印相表（12/24/36 装填 + ShutterSoundEngine 过片音效 + 负片/反转片基）；③ 个人照片墙/地理足迹拼贴看板（软木板/莫奈网格双风格 + GPS/EXIF 聚类）；④ 拍同款/配方扫码接力卡（LPR2 CRC32 无损编码 + 暗房/卷标卡）；⑤ 真·非破坏性编辑栈（节点开关回改重算）；⑥ 主体破框 OOB（AUTO/PORTRAIT/LANDSCAPE/HYBRID 多算法融合 + 65:24/超宽幅破框）；⑦ 离线路人杂物消除（纯本地扩散修复 + 内存上限保护）",
-    "完整保留 8466.mp4 手风琴轮播、ULTRA_WIDE_FRAME（xiangkuang_frame.png）局部反转与 65:24 宽幅电影快门，夸克网盘备用链接：https://pan.quark.cn/s/3dfb60c6ad17?pwd=rSmt（提取码：rSmt）"
+    "强制统一「先选图/选素材 → 再进编辑」流程：7 大实验室模块（Live 图全链路工坊、虚拟胶卷盒/接触印相表、足迹照片墙、配方扫码卡、非破坏性编辑栈、主体破框、离线路人消除）及 ULTRA_WIDE_FRAME 超宽幅相框点击入口后均先弹出统一媒体选择器（支持单/多选数量提示），确认后带素材直达工作台并在顶栏保留「更换素材」按钮",
+    "全层级横屏折叠屏式自适应穿透（ProvideWindowAdaptiveLayout / LocalWindowAdaptiveLayout）：全局透传窗口尺寸分类，一级页切换左侧固定宽度 NavigationRail；选图器横屏自适应 4–6 列网格；二级/三级实验室模块与反转快门编辑器横屏自动切换「左主画布 + 右侧竖向快门/参数抽屉」双栏分屏，杜绝竖屏硬拉伸",
+    "收口至 v1.0.9.8.0（Build 43），夸克网盘备用链接：https://pan.quark.cn/s/3dfb60c6ad17?pwd=rSmt（提取码：rSmt）"
   ],
-  "sha256": "dbf65d7aaf11d94358930483b27679d59a292106f12bfb1f8734bbec0753caa9",
+  "sha256": "3b69c89ea96ab14fa28b3c4fb140b2fc56b8fd0a39340a05dab727136cd686c7",
   "history": [
+    {
+      "versionCode": 43,
+      "versionName": "1.0.9.8.0",
+      "releaseDate": "2026-12-20",
+      "changelog": [
+        "强制统一「先选图/选素材 → 再进编辑」流程：7 大实验室模块（Live 图全链路工坊、虚拟胶卷盒/接触印相表、足迹照片墙、配方扫码卡、非破坏性编辑栈、主体破框、离线路人消除）及 ULTRA_WIDE_FRAME 超宽幅相框点击入口后均先弹出统一媒体选择器（支持单/多选数量提示），确认后带素材直达工作台并在顶栏保留「更换素材」按钮",
+        "全层级横屏折叠屏式自适应穿透（ProvideWindowAdaptiveLayout / LocalWindowAdaptiveLayout）：全局透传窗口尺寸分类，一级页切换左侧固定宽度 NavigationRail；选图器横屏自适应 4–6 列网格；二级/三级实验室模块与反转快门编辑器横屏自动切换「左主画布 + 右侧竖向快门/参数抽屉」双栏分屏，杜绝竖屏硬拉伸",
+        "收口至 v1.0.9.8.0（Build 43），夸克网盘备用链接：https://pan.quark.cn/s/3dfb60c6ad17?pwd=rSmt（提取码：rSmt）"
+      ]
+    },
     {
       "versionCode": 42,
       "versionName": "1.0.9.8.0",
