@@ -1,14 +1,24 @@
 {
-  "versionCode": 40,
-  "versionName": "1.0.9.7.9",
-  "apkUrl": "https://github.com/ZhangLucky-hash/Lucky-photo-releases/releases/download/v1.0.9.7.9/LuckyPhoto-v1.0.9.7.9.apk",
+  "versionCode": 41,
+  "versionName": "1.0.9.8.0",
+  "apkUrl": "https://github.com/ZhangLucky-hash/Lucky-photo-releases/releases/download/v1.0.9.8.0/LuckyPhoto-v1.0.9.8.0.apk",
   "changelog": [
-    "颜色反转快门工作台全新拆分三大独立模式页面：将此前挤在底部标签条的切换方式升级为「全画幅反转」「65:24 宽幅电影反转」「1:1 取景框反转」各自独立的界面与隔离状态（参数、缩放平移与图层互不串扰、不残留旧图）",
-    "新增按 8466.mp4 手感重构的「等高圆角手风琴卡片切换动画」（InversionCardStackHub）：所有卡片等高对齐，聚焦卡片展开为宽幅圆角方卡（RoundedCornerShape 28.dp），两侧卡片横向压缩为细长圆角竖条，滑动时宽度平滑互补并实现快门窗口式内容裁剪与视差揭示，配低回弹阻尼弹簧吸附",
-    "「65:24 宽幅电影反转快门」新增镂空取景框抠图选图与局部反转：框内直接点击「选择图片」导入/替换素材，支持双指缩放（1x–4x）与拖动适配 65:24 框体（双击或点击复位），颜色反转与快门微黑脉冲严格限定在导入图片视口内，外框与背景全程不受影响；同步保留自研机械快门音效与 EXIF/画质导出（静态成片 JPEG / MP4 / GIF / Live 图）"
+    "「创作工坊」顶部核心模块重构为对齐 8466.mp4 手感的等高圆角手风琴宽度形变轮播（WorkshopAccordionCarousel）：将「65:24 宽幅电影胶片反转快门」「超宽幅取景相框反转」「3D 立体树与底图融合二维码」「图片快闪」纳入统一横向卡片滑轨，支持快门窗口式裁剪视差与阻尼回弹，保留右上角「扫码修图」入口及底部导航栏稳定",
+    "正式接入 ULTRA_WIDE_FRAME「超宽幅取景相框反转」模块：基于 xiangkuang_frame.png 透明镂空相框，支持从创作工坊一键直达、框内嵌图双指缩放与拖动平移，颜色反转与帧 0 快门微黑脉冲严格限定在导入图片视口内（外框/黄金螺旋线/十字准星/刻度尺/焦段标记全程静止不反转），支持导出 MP4 / GIF / Live 图 / 静态 JPEG（保留 EXIF/画质）",
+    "保持三大反转模式状态完全隔离与自研机械快门音效，同步提供夸克网盘备用下载链接：https://pan.quark.cn/s/3dfb60c6ad17?pwd=rSmt"
   ],
-  "sha256": "4c38d4c398e0c4092088e14ec9090f2eb2def336c0d8119577d6181d217b8362",
+  "sha256": "5909bc6149f0e6769e877095aa430f6e7df8137bb76632fc6e3b370a60b2f944",
   "history": [
+    {
+      "versionCode": 41,
+      "versionName": "1.0.9.8.0",
+      "releaseDate": "2026-12-19",
+      "changelog": [
+        "「创作工坊」顶部核心模块重构为对齐 8466.mp4 手感的等高圆角手风琴宽度形变轮播（WorkshopAccordionCarousel）：将「65:24 宽幅电影胶片反转快门」「超宽幅取景相框反转」「3D 立体树与底图融合二维码」「图片快闪」纳入统一横向卡片滑轨，支持快门窗口式裁剪视差与阻尼回弹，保留右上角「扫码修图」入口及底部导航栏稳定",
+        "正式接入 ULTRA_WIDE_FRAME「超宽幅取景相框反转」模块：基于 xiangkuang_frame.png 透明镂空相框，支持从创作工坊一键直达、框内嵌图双指缩放与拖动平移，颜色反转与帧 0 快门微黑脉冲严格限定在导入图片视口内（外框/黄金螺旋线/十字准星/刻度尺/焦段标记全程静止不反转），支持导出 MP4 / GIF / Live 图 / 静态 JPEG（保留 EXIF/画质）",
+        "保持三大反转模式状态完全隔离与自研机械快门音效，同步提供夸克网盘备用下载链接：https://pan.quark.cn/s/3dfb60c6ad17?pwd=rSmt"
+      ]
+    },
     {
       "versionCode": 40,
       "versionName": "1.0.9.7.9",
