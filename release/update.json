@@ -1,14 +1,24 @@
 {
-  "versionCode": 41,
+  "versionCode": 42,
   "versionName": "1.0.9.8.0",
-  "apkUrl": "https://github.com/ZhangLucky-hash/Lucky-photo-releases/releases/download/v1.0.9.8.0/LuckyPhoto-v1.0.9.8.0.apk",
+  "apkUrl": "https://github.com/ZhangLucky-hash/Lucky-photo-releases/releases/download/v1.0.9.8.0/LuckyPhoto-v1.0.9.8.0-build42.apk",
   "changelog": [
-    "「创作工坊」顶部核心模块重构为对齐 8466.mp4 手感的等高圆角手风琴宽度形变轮播（WorkshopAccordionCarousel）：将「65:24 宽幅电影胶片反转快门」「超宽幅取景相框反转」「3D 立体树与底图融合二维码」「图片快闪」纳入统一横向卡片滑轨，支持快门窗口式裁剪视差与阻尼回弹，保留右上角「扫码修图」入口及底部导航栏稳定",
-    "正式接入 ULTRA_WIDE_FRAME「超宽幅取景相框反转」模块：基于 xiangkuang_frame.png 透明镂空相框，支持从创作工坊一键直达、框内嵌图双指缩放与拖动平移，颜色反转与帧 0 快门微黑脉冲严格限定在导入图片视口内（外框/黄金螺旋线/十字准星/刻度尺/焦段标记全程静止不反转），支持导出 MP4 / GIF / Live 图 / 静态 JPEG（保留 EXIF/画质）",
-    "保持三大反转模式状态完全隔离与自研机械快门音效，同步提供夸克网盘备用下载链接：https://pan.quark.cn/s/3dfb60c6ad17?pwd=rSmt"
+    "全 App 横屏折叠屏式自适应布局重做（WindowAdaptiveLayout）：横屏/宽屏自动将底部通栏导航切换为左侧固定宽度 M3 NavigationRail（影像/合集/创作/我的），7 大新模块与编辑页自动启用「左预览 + 右参数」双栏分屏，消除横屏底栏过宽与遮挡问题",
+    "正式并入 7 大纯本地离线实验模块（统一挂载于「创作工坊 → 实验室模块」）：① Live 图全链路工坊与 3/4 格连拍条；② 虚拟胶卷盒/接触印相表（12/24/36 装填 + ShutterSoundEngine 过片音效 + 负片/反转片基）；③ 个人照片墙/地理足迹拼贴看板（软木板/莫奈网格双风格 + GPS/EXIF 聚类）；④ 拍同款/配方扫码接力卡（LPR2 CRC32 无损编码 + 暗房/卷标卡）；⑤ 真·非破坏性编辑栈（节点开关回改重算）；⑥ 主体破框 OOB（AUTO/PORTRAIT/LANDSCAPE/HYBRID 多算法融合 + 65:24/超宽幅破框）；⑦ 离线路人杂物消除（纯本地扩散修复 + 内存上限保护）",
+    "完整保留 8466.mp4 手风琴轮播、ULTRA_WIDE_FRAME（xiangkuang_frame.png）局部反转与 65:24 宽幅电影快门，夸克网盘备用链接：https://pan.quark.cn/s/3dfb60c6ad17?pwd=rSmt（提取码：rSmt）"
   ],
-  "sha256": "5909bc6149f0e6769e877095aa430f6e7df8137bb76632fc6e3b370a60b2f944",
+  "sha256": "dbf65d7aaf11d94358930483b27679d59a292106f12bfb1f8734bbec0753caa9",
   "history": [
+    {
+      "versionCode": 42,
+      "versionName": "1.0.9.8.0",
+      "releaseDate": "2026-12-20",
+      "changelog": [
+        "全 App 横屏折叠屏式自适应布局重做（WindowAdaptiveLayout）：横屏/宽屏自动将底部通栏导航切换为左侧固定宽度 M3 NavigationRail（影像/合集/创作/我的），7 大新模块与编辑页自动启用「左预览 + 右参数」双栏分屏，消除横屏底栏过宽与遮挡问题",
+        "正式并入 7 大纯本地离线实验模块（统一挂载于「创作工坊 → 实验室模块」）：① Live 图全链路工坊与 3/4 格连拍条；② 虚拟胶卷盒/接触印相表（12/24/36 装填 + ShutterSoundEngine 过片音效 + 负片/反转片基）；③ 个人照片墙/地理足迹拼贴看板（软木板/莫奈网格双风格 + GPS/EXIF 聚类）；④ 拍同款/配方扫码接力卡（LPR2 CRC32 无损编码 + 暗房/卷标卡）；⑤ 真·非破坏性编辑栈（节点开关回改重算）；⑥ 主体破框 OOB（AUTO/PORTRAIT/LANDSCAPE/HYBRID 多算法融合 + 65:24/超宽幅破框）；⑦ 离线路人杂物消除（纯本地扩散修复 + 内存上限保护）",
+        "完整保留 8466.mp4 手风琴轮播、ULTRA_WIDE_FRAME（xiangkuang_frame.png）局部反转与 65:24 宽幅电影快门，夸克网盘备用链接：https://pan.quark.cn/s/3dfb60c6ad17?pwd=rSmt（提取码：rSmt）"
+      ]
+    },
     {
       "versionCode": 41,
       "versionName": "1.0.9.8.0",
