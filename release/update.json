@@ -1,14 +1,24 @@
 {
-  "versionCode": 44,
-  "versionName": "1.0.9.8.1",
-  "apkUrl": "https://github.com/ZhangLucky-hash/Lucky-photo-releases/releases/download/v1.0.9.8.1/LuckyPhoto-v1.0.9.8.1.apk",
+  "versionCode": 45,
+  "versionName": "1.0.9.8.2",
+  "apkUrl": "https://github.com/ZhangLucky-hash/Lucky-photo-releases/releases/download/v1.0.9.8.2/LuckyPhoto-v1.0.9.8.2.apk",
   "changelog": [
-    "对照 8488.jpg 重构全层级横屏「画布优先、控件靠边、零悬浮遮挡」布局：主修图页（:photo-editor-plugin）顶栏压缩至 46.dp，隐藏横屏底部双层栏，左侧主画布占比约 82%–84%，右侧新增双列深色竖轨（内列 80.dp 可滚动工具列 + 1.dp 分隔线 + 外列 58.dp「样式 / < 工具 / 导出」分类列）",
-    "收紧二级/三级编辑界面横屏比例：7 大实验室模块右侧参数栏固定 236.dp（左画布约 74%–80%+）；颜色反转快门编辑器（65:24 / ULTRA_WIDE_FRAME / 全画幅）右侧竖向快门轨固定 108.dp（左画布约 86%–88%）",
-    "完整保留全层级自适应 NavigationRail、选图器 4–6 列网格、7 大实验室模块强制「先选图 → 再进编辑」、8466.mp4 手风琴轮播与自研快门音效；夸克网盘备用链接：https://pan.quark.cn/s/3dfb60c6ad17?pwd=rSmt（提取码：rSmt）"
+    "接入 isnet-general-use-fp16.onnx（86.46 MB）离线主体分割与严格 1:1 裁背景破框（零主体放大）+ 自定义画布尺寸（原图/1:1/4:5/9:16/16:9/65:24/2.63:1 + 1080p/2K/4K 上限保护），基于 onnxruntime-android 1.32.0（多线程 CPU / 可选 NNAPI，按需加载并在退出或 onTrimMemory 释放）与 API 33+ AGSL RuntimeShader 实时预览",
+    "新增 OobHistoryStore 持久化步骤记忆（按原图 SHA-256 指纹落盘、LRU 上限 20 张 / 128 MB，基于脏矩形增量 MaskUndoStack）与「AI 涂抹识别」局部补全笔刷（松手即裁剪 ROI 外扩 20% 推理融合、小区域边缘吸附回退、原子撤销），支持透明底 PNG 与独立 Alpha 蒙版双导出",
+    "完整保留全层级横屏折叠屏式自适应与左图右控画布优先布局（:photo-editor-plugin、CreativeLabsScreens.kt、InversionModeScreens.kt）及自研快门音效；夸克网盘备用链接：https://pan.quark.cn/s/3dfb60c6ad17?pwd=rSmt（提取码：rSmt）"
   ],
-  "sha256": "2f1fb6ded65e4af076c49ecba38cd29ad49a2ca84fa58a641b5a3d0981e80ecf",
+  "sha256": "c49480eae3d1f1a9d1870c891a3fed51679c50e81e31228b48c0dfcae23f387b",
   "history": [
+    {
+      "versionCode": 45,
+      "versionName": "1.0.9.8.2",
+      "releaseDate": "2026-12-20",
+      "changelog": [
+        "接入 isnet-general-use-fp16.onnx（86.46 MB）离线主体分割与严格 1:1 裁背景破框（零主体放大）+ 自定义画布尺寸（原图/1:1/4:5/9:16/16:9/65:24/2.63:1 + 1080p/2K/4K 上限保护），基于 onnxruntime-android 1.32.0（多线程 CPU / 可选 NNAPI，按需加载并在退出或 onTrimMemory 释放）与 API 33+ AGSL RuntimeShader 实时预览",
+        "新增 OobHistoryStore 持久化步骤记忆（按原图 SHA-256 指纹落盘、LRU 上限 20 张 / 128 MB，基于脏矩形增量 MaskUndoStack）与「AI 涂抹识别」局部补全笔刷（松手即裁剪 ROI 外扩 20% 推理融合、小区域边缘吸附回退、原子撤销），支持透明底 PNG 与独立 Alpha 蒙版双导出",
+        "完整保留全层级横屏折叠屏式自适应与左图右控画布优先布局（:photo-editor-plugin、CreativeLabsScreens.kt、InversionModeScreens.kt）及自研快门音效；夸克网盘备用链接：https://pan.quark.cn/s/3dfb60c6ad17?pwd=rSmt（提取码：rSmt）"
+      ]
+    },
     {
       "versionCode": 44,
       "versionName": "1.0.9.8.1",
