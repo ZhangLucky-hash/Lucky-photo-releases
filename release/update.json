@@ -1,14 +1,24 @@
 {
-  "versionCode": 43,
-  "versionName": "1.0.9.8.0",
-  "apkUrl": "https://github.com/ZhangLucky-hash/Lucky-photo-releases/releases/download/v1.0.9.8.0/LuckyPhoto-v1.0.9.8.0-build43.apk",
+  "versionCode": 44,
+  "versionName": "1.0.9.8.1",
+  "apkUrl": "https://github.com/ZhangLucky-hash/Lucky-photo-releases/releases/download/v1.0.9.8.1/LuckyPhoto-v1.0.9.8.1.apk",
   "changelog": [
-    "强制统一「先选图/选素材 → 再进编辑」流程：7 大实验室模块（Live 图全链路工坊、虚拟胶卷盒/接触印相表、足迹照片墙、配方扫码卡、非破坏性编辑栈、主体破框、离线路人消除）及 ULTRA_WIDE_FRAME 超宽幅相框点击入口后均先弹出统一媒体选择器（支持单/多选数量提示），确认后带素材直达工作台并在顶栏保留「更换素材」按钮",
-    "全层级横屏折叠屏式自适应穿透（ProvideWindowAdaptiveLayout / LocalWindowAdaptiveLayout）：全局透传窗口尺寸分类，一级页切换左侧固定宽度 NavigationRail；选图器横屏自适应 4–6 列网格；二级/三级实验室模块与反转快门编辑器横屏自动切换「左主画布 + 右侧竖向快门/参数抽屉」双栏分屏，杜绝竖屏硬拉伸",
-    "收口至 v1.0.9.8.0（Build 43），夸克网盘备用链接：https://pan.quark.cn/s/3dfb60c6ad17?pwd=rSmt（提取码：rSmt）"
+    "对照 8488.jpg 重构全层级横屏「画布优先、控件靠边、零悬浮遮挡」布局：主修图页（:photo-editor-plugin）顶栏压缩至 46.dp，隐藏横屏底部双层栏，左侧主画布占比约 82%–84%，右侧新增双列深色竖轨（内列 80.dp 可滚动工具列 + 1.dp 分隔线 + 外列 58.dp「样式 / < 工具 / 导出」分类列）",
+    "收紧二级/三级编辑界面横屏比例：7 大实验室模块右侧参数栏固定 236.dp（左画布约 74%–80%+）；颜色反转快门编辑器（65:24 / ULTRA_WIDE_FRAME / 全画幅）右侧竖向快门轨固定 108.dp（左画布约 86%–88%）",
+    "完整保留全层级自适应 NavigationRail、选图器 4–6 列网格、7 大实验室模块强制「先选图 → 再进编辑」、8466.mp4 手风琴轮播与自研快门音效；夸克网盘备用链接：https://pan.quark.cn/s/3dfb60c6ad17?pwd=rSmt（提取码：rSmt）"
   ],
-  "sha256": "3b69c89ea96ab14fa28b3c4fb140b2fc56b8fd0a39340a05dab727136cd686c7",
+  "sha256": "2f1fb6ded65e4af076c49ecba38cd29ad49a2ca84fa58a641b5a3d0981e80ecf",
   "history": [
+    {
+      "versionCode": 44,
+      "versionName": "1.0.9.8.1",
+      "releaseDate": "2026-12-20",
+      "changelog": [
+        "对照 8488.jpg 重构全层级横屏「画布优先、控件靠边、零悬浮遮挡」布局：主修图页（:photo-editor-plugin）顶栏压缩至 46.dp，隐藏横屏底部双层栏，左侧主画布占比约 82%–84%，右侧新增双列深色竖轨（内列 80.dp 可滚动工具列 + 1.dp 分隔线 + 外列 58.dp「样式 / < 工具 / 导出」分类列）",
+        "收紧二级/三级编辑界面横屏比例：7 大实验室模块右侧参数栏固定 236.dp（左画布约 74%–80%+）；颜色反转快门编辑器（65:24 / ULTRA_WIDE_FRAME / 全画幅）右侧竖向快门轨固定 108.dp（左画布约 86%–88%）",
+        "完整保留全层级自适应 NavigationRail、选图器 4–6 列网格、7 大实验室模块强制「先选图 → 再进编辑」、8466.mp4 手风琴轮播与自研快门音效；夸克网盘备用链接：https://pan.quark.cn/s/3dfb60c6ad17?pwd=rSmt（提取码：rSmt）"
+      ]
+    },
     {
       "versionCode": 43,
       "versionName": "1.0.9.8.0",
