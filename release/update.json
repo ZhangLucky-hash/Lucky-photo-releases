@@ -1,14 +1,24 @@
 {
-  "versionCode": 46,
-  "versionName": "1.0.9.8.3",
-  "apkUrl": "https://github.com/ZhangLucky-hash/Lucky-photo-releases/releases/download/v1.0.9.8.3/LuckyPhoto-v1.0.9.8.3.apk",
+  "versionCode": 47,
+  "versionName": "1.0.9.8.4",
+  "apkUrl": "https://github.com/ZhangLucky-hash/Lucky-photo-releases/releases/download/v1.0.9.8.4/LuckyPhoto-v1.0.9.8.4.apk",
   "changelog": [
-    "彻底重做全层级横屏画布优先布局：修复主修图页（:photo-editor-plugin）进入任意子工具（调整图片/粗粒胶片/局部/蒙版/裁剪/水印等）时 ActiveToolEditorPanel 弹回底部挤小图片的根因，横屏下强制挂载在右侧竖轨（248.dp 可滚动），左侧画布始终占满垂直高度；顶栏压至 42.dp，双列工具轨收窄至 72.dp + 52.dp",
-    "7 大实验室模块（含主体破框 OOB、Live 图、虚拟胶卷、足迹墙、配方扫码、非破坏性编辑栈、路人消除）去冗余边距贴左展开（Alignment.CenterStart），右侧参数栏由 236.dp 收窄至 196.dp 并新增顶栏「收起栏 / 展开参数」一键开关（收起后画布可达 96%+）；同步修正贴左后 AI 涂抹与手动笔刷像素坐标映射",
-    "65:24 / ULTRA_WIDE_FRAME / 全画幅反转快门编辑器横屏贴左放大、快门竖轨由 108.dp 收窄至 84.dp；完整保留 IS-Net FP16 离线破框、OobHistoryStore 持久化记忆与 AI 涂抹识别，夸克网盘备用链接：https://pan.quark.cn/s/3dfb60c6ad17?pwd=rSmt（提取码：rSmt）"
+    "统一选择素材页（InAppMediaPickerSheet）新增图库同款类型/参数角标：直接复用 MediaFormatHelper.quickGridBadge 与 PhotoItem.isMotionPhoto，在缩略图右下角显示 LIVE 实况图标徽章、RAW/DNG 琥珀色徽章、视频播放时长（如 0:14）及 GIF/HEIF 等轻量化角标；多选模式保留右上角选中序号/勾选态",
+    "新增顶部筛选芯片（全部 / 实况照片 / RAW / 视频）及横屏折叠屏式双栏选图布局（左侧 146.dp 相册列表 + 右侧多列网格 + 紧凑底部已选托盘，fillMaxHeight 0.94f 杜绝挤缩与遮挡）",
+    "完整保留全层级横屏画布优先布局、IS-Net FP16 离线主体破框、OobHistoryStore 持久化步骤记忆与 AI 涂抹识别；夸克网盘备用链接：https://pan.quark.cn/s/3dfb60c6ad17?pwd=rSmt（提取码：rSmt）"
   ],
-  "sha256": "947e47e726eed14f17adc1e031df09c0e23bddefda67bb07883749a0b6ea9e84",
+  "sha256": "c5509558ba902424a8bf51f11343a8ac413e719b58efc81dbbb85944353f7bef",
   "history": [
+    {
+      "versionCode": 47,
+      "versionName": "1.0.9.8.4",
+      "releaseDate": "2026-12-20",
+      "changelog": [
+        "统一选择素材页（InAppMediaPickerSheet）新增图库同款类型/参数角标：直接复用 MediaFormatHelper.quickGridBadge 与 PhotoItem.isMotionPhoto，在缩略图右下角显示 LIVE 实况图标徽章、RAW/DNG 琥珀色徽章、视频播放时长（如 0:14）及 GIF/HEIF 等轻量化角标；多选模式保留右上角选中序号/勾选态",
+        "新增顶部筛选芯片（全部 / 实况照片 / RAW / 视频）及横屏折叠屏式双栏选图布局（左侧 146.dp 相册列表 + 右侧多列网格 + 紧凑底部已选托盘，fillMaxHeight 0.94f 杜绝挤缩与遮挡）",
+        "完整保留全层级横屏画布优先布局、IS-Net FP16 离线主体破框、OobHistoryStore 持久化步骤记忆与 AI 涂抹识别；夸克网盘备用链接：https://pan.quark.cn/s/3dfb60c6ad17?pwd=rSmt（提取码：rSmt）"
+      ]
+    },
     {
       "versionCode": 46,
       "versionName": "1.0.9.8.3",
