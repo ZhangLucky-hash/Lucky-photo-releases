@@ -283,8 +283,8 @@
   "windowsVersionCode": 47,
   "windowsVersionName": "1.0.9.8.4",
   "windowsUrl": "https://github.com/ZhangLucky-hash/Lucky-photo-releases/releases/download/v1.0.9.8.4/LuckyPhoto-Windows-1.0.9.8.4.exe",
-  "windowsSha256": "cc3c2954590f62ffbac6f522785a63887aee58f20732c04b13604cff5221c112",
-  "windowsSizeBytes": 231713421,
+  "windowsSha256": "41e9bca0ceffd762291c64eee4fb6c67116d70042fa2170bbfac92dd562a5bf2",
+  "windowsSizeBytes": 231784000,
   "windowsChangelog": [
     "Material Design 3 + 莫奈动态取色全量重做：影像 / 合集 / 创作 / 我的 四大主导航、暗色/亮色自适应圆角卡片、打开图片自动提取莫奈主题色",
     "创作工坊右置紧凑双列竖轨（画布贴边最大化）：节点可开关/上移/下移排序的非破坏性编辑栈（曝光/高光阴影/色温色调/自然饱和/3点RGB曲线/自动白平衡/锐化/结构/清晰度/HDR/景深虚化/粗粒胶片/裁剪旋转畸变/EXIF编辑/OPPO与自定义水印/连拍批量同步配方）",
