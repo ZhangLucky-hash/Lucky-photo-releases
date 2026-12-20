@@ -283,11 +283,11 @@
   "windowsVersionCode": 47,
   "windowsVersionName": "1.0.9.8.4",
   "windowsUrl": "https://github.com/ZhangLucky-hash/Lucky-photo-releases/releases/download/v1.0.9.8.4/LuckyPhoto-Windows-1.0.9.8.4.exe",
-  "windowsSha256": "c3c428f87fa3fb0aa61bd131fb308a60632cb7e5671d8408dd2d8acbedf0f620",
-  "windowsSizeBytes": 226831912,
+  "windowsSha256": "cc3c2954590f62ffbac6f522785a63887aee58f20732c04b13604cff5221c112",
+  "windowsSizeBytes": 231713421,
   "windowsChangelog": [
-    "新增 Lucky Photo Windows 桌面端（独立目录 windows_desktop/，对齐 Android v1.0.9.8.4 / Build 47）",
-    "采用宽屏工作台布局（左侧导航栏 + 中央高占比画布 + 右侧可折叠参数栏，支持 Ctrl+0 复位与 Ctrl+B 折叠）",
-    "内置 isnet-general-use-fp16.onnx 离线主体破框 v2（严格 1:1 裁背景、MaskUndoStack 增量撤销、OobHistoryStore 持久化记忆、AI 涂抹 ROI 20% 补全）、65:24 / ULTRA_WIDE_FRAME 颜色反转快门、非破坏性编辑栈、离线路人消除、虚拟胶卷与足迹看板、LPR2 3D 树融合二维码；夸克网盘备用：https://pan.quark.cn/s/3dfb60c6ad17?pwd=rSmt（提取码：rSmt）"
+    "Material Design 3 + 莫奈动态取色全量重做：影像 / 合集 / 创作 / 我的 四大主导航、暗色/亮色自适应圆角卡片、打开图片自动提取莫奈主题色",
+    "创作工坊右置紧凑双列竖轨（画布贴边最大化）：节点可开关/上移/下移排序的非破坏性编辑栈（曝光/高光阴影/色温色调/自然饱和/3点RGB曲线/自动白平衡/锐化/结构/清晰度/HDR/景深虚化/粗粒胶片/裁剪旋转畸变/EXIF编辑/OPPO与自定义水印/连拍批量同步配方）",
+    "内置 IS-Net FP16 离线主体破框 v2、65:24 / ULTRA_WIDE_FRAME / 全画幅反转快门（机械快门 WAV 音效 + 显影脉冲 + MP4/GIF/JPEG + Live 动静分离抽帧 + 3/4格连拍条 + 图片快闪）、离线路人消除（放大镜预览 + 撤销/重做）、12/24/36 虚拟胶卷盒与足迹看板、LPR2 3D 旋转树底图融合二维码（360°旋转/90°俯视扫码）、27 版内置更新日志与 SHA-256 去重同步；夸克网盘备用：https://pan.quark.cn/s/3dfb60c6ad17?pwd=rSmt（提取码：rSmt）"
   ]
 }
