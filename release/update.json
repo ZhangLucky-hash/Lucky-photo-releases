@@ -279,5 +279,15 @@
         "支持 Android 8.0+ 安装未知应用权限引导与 FileProvider 唤起系统安装器"
       ]
     }
+  ],
+  "windowsVersionCode": 47,
+  "windowsVersionName": "1.0.9.8.4",
+  "windowsUrl": "https://github.com/ZhangLucky-hash/Lucky-photo-releases/releases/download/v1.0.9.8.4/LuckyPhoto-Windows-1.0.9.8.4.exe",
+  "windowsSha256": "c3c428f87fa3fb0aa61bd131fb308a60632cb7e5671d8408dd2d8acbedf0f620",
+  "windowsSizeBytes": 226831912,
+  "windowsChangelog": [
+    "新增 Lucky Photo Windows 桌面端（独立目录 windows_desktop/，对齐 Android v1.0.9.8.4 / Build 47）",
+    "采用宽屏工作台布局（左侧导航栏 + 中央高占比画布 + 右侧可折叠参数栏，支持 Ctrl+0 复位与 Ctrl+B 折叠）",
+    "内置 isnet-general-use-fp16.onnx 离线主体破框 v2（严格 1:1 裁背景、MaskUndoStack 增量撤销、OobHistoryStore 持久化记忆、AI 涂抹 ROI 20% 补全）、65:24 / ULTRA_WIDE_FRAME 颜色反转快门、非破坏性编辑栈、离线路人消除、虚拟胶卷与足迹看板、LPR2 3D 树融合二维码；夸克网盘备用：https://pan.quark.cn/s/3dfb60c6ad17?pwd=rSmt（提取码：rSmt）"
   ]
 }
