@@ -1,14 +1,24 @@
 {
-  "versionCode": 45,
-  "versionName": "1.0.9.8.2",
-  "apkUrl": "https://github.com/ZhangLucky-hash/Lucky-photo-releases/releases/download/v1.0.9.8.2/LuckyPhoto-v1.0.9.8.2.apk",
+  "versionCode": 46,
+  "versionName": "1.0.9.8.3",
+  "apkUrl": "https://github.com/ZhangLucky-hash/Lucky-photo-releases/releases/download/v1.0.9.8.3/LuckyPhoto-v1.0.9.8.3.apk",
   "changelog": [
-    "接入 isnet-general-use-fp16.onnx（86.46 MB）离线主体分割与严格 1:1 裁背景破框（零主体放大）+ 自定义画布尺寸（原图/1:1/4:5/9:16/16:9/65:24/2.63:1 + 1080p/2K/4K 上限保护），基于 onnxruntime-android 1.32.0（多线程 CPU / 可选 NNAPI，按需加载并在退出或 onTrimMemory 释放）与 API 33+ AGSL RuntimeShader 实时预览",
-    "新增 OobHistoryStore 持久化步骤记忆（按原图 SHA-256 指纹落盘、LRU 上限 20 张 / 128 MB，基于脏矩形增量 MaskUndoStack）与「AI 涂抹识别」局部补全笔刷（松手即裁剪 ROI 外扩 20% 推理融合、小区域边缘吸附回退、原子撤销），支持透明底 PNG 与独立 Alpha 蒙版双导出",
-    "完整保留全层级横屏折叠屏式自适应与左图右控画布优先布局（:photo-editor-plugin、CreativeLabsScreens.kt、InversionModeScreens.kt）及自研快门音效；夸克网盘备用链接：https://pan.quark.cn/s/3dfb60c6ad17?pwd=rSmt（提取码：rSmt）"
+    "彻底重做全层级横屏画布优先布局：修复主修图页（:photo-editor-plugin）进入任意子工具（调整图片/粗粒胶片/局部/蒙版/裁剪/水印等）时 ActiveToolEditorPanel 弹回底部挤小图片的根因，横屏下强制挂载在右侧竖轨（248.dp 可滚动），左侧画布始终占满垂直高度；顶栏压至 42.dp，双列工具轨收窄至 72.dp + 52.dp",
+    "7 大实验室模块（含主体破框 OOB、Live 图、虚拟胶卷、足迹墙、配方扫码、非破坏性编辑栈、路人消除）去冗余边距贴左展开（Alignment.CenterStart），右侧参数栏由 236.dp 收窄至 196.dp 并新增顶栏「收起栏 / 展开参数」一键开关（收起后画布可达 96%+）；同步修正贴左后 AI 涂抹与手动笔刷像素坐标映射",
+    "65:24 / ULTRA_WIDE_FRAME / 全画幅反转快门编辑器横屏贴左放大、快门竖轨由 108.dp 收窄至 84.dp；完整保留 IS-Net FP16 离线破框、OobHistoryStore 持久化记忆与 AI 涂抹识别，夸克网盘备用链接：https://pan.quark.cn/s/3dfb60c6ad17?pwd=rSmt（提取码：rSmt）"
   ],
-  "sha256": "c49480eae3d1f1a9d1870c891a3fed51679c50e81e31228b48c0dfcae23f387b",
+  "sha256": "947e47e726eed14f17adc1e031df09c0e23bddefda67bb07883749a0b6ea9e84",
   "history": [
+    {
+      "versionCode": 46,
+      "versionName": "1.0.9.8.3",
+      "releaseDate": "2026-12-20",
+      "changelog": [
+        "彻底重做全层级横屏画布优先布局：修复主修图页（:photo-editor-plugin）进入任意子工具（调整图片/粗粒胶片/局部/蒙版/裁剪/水印等）时 ActiveToolEditorPanel 弹回底部挤小图片的根因，横屏下强制挂载在右侧竖轨（248.dp 可滚动），左侧画布始终占满垂直高度；顶栏压至 42.dp，双列工具轨收窄至 72.dp + 52.dp",
+        "7 大实验室模块（含主体破框 OOB、Live 图、虚拟胶卷、足迹墙、配方扫码、非破坏性编辑栈、路人消除）去冗余边距贴左展开（Alignment.CenterStart），右侧参数栏由 236.dp 收窄至 196.dp 并新增顶栏「收起栏 / 展开参数」一键开关（收起后画布可达 96%+）；同步修正贴左后 AI 涂抹与手动笔刷像素坐标映射",
+        "65:24 / ULTRA_WIDE_FRAME / 全画幅反转快门编辑器横屏贴左放大、快门竖轨由 108.dp 收窄至 84.dp；完整保留 IS-Net FP16 离线破框、OobHistoryStore 持久化记忆与 AI 涂抹识别，夸克网盘备用链接：https://pan.quark.cn/s/3dfb60c6ad17?pwd=rSmt（提取码：rSmt）"
+      ]
+    },
     {
       "versionCode": 45,
       "versionName": "1.0.9.8.2",
