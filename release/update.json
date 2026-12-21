@@ -1,14 +1,25 @@
 {
-  "versionCode": 50,
-  "versionName": "1.0.9.8.7",
-  "apkUrl": "https://github.com/ZhangLucky-hash/Lucky-photo-releases/releases/download/v1.0.9.8.7/LuckyPhoto-v1.0.9.8.7.apk",
+  "versionCode": 51,
+  "versionName": "1.0.9.8.8",
+  "apkUrl": "https://github.com/ZhangLucky-hash/Lucky-photo-releases/releases/download/v1.0.9.8.8/LuckyPhoto-v1.0.9.8.8.apk",
+  "apkSizeBytes": 340778589,
   "changelog": [
-    "1:1 复刻 LocalSend Protocol v2.1 双端互传引擎（Android ↔ Windows）：接入 UDP 多播 224.0.0.167:53317 发现、收到广播立即 HTTP /register 双向注册及 3.5 秒自动 /24 局域网并发 HTTP 兜底扫描；默认端口 53317（冲突自动回退 53318..53330），保留手动 IP、设备配对码与 LPX1 二维码直连",
-    "彻底修复 Android 9+ 局域网明文 HTTP 被系统拦截的根因（启用 usesCleartextTraffic）；传输改用 prepare-upload → 弹窗确认/配对码 → 单连接 128KB/64KB 真流式上传与边收边算 SHA-256（零整文件入内存、防大图/视频超时），支持单文件最多 3 次自动重试、SHA-256 秒传去重与一键取消",
-    "新增全阶段实时传输日志面板（发现 → 握手 → 流式进度 → SHA-256 校验 → 完成）杜绝静默吞异常；夸克网盘备用链接：https://pan.quark.cn/s/3dfb60c6ad17?pwd=rSmt（提取码：rSmt）"
+    "LocalSend v2.1 协议深度对齐与双端双向实测闭环（Android ↔ Windows）：单端口（默认 53317，冲突自动退避 53318..53330）支持 HTTP+HTTPS 双协议自动探测与自签名 X.509 证书 DER SHA-256 指纹校验；新增多候选网卡 HTTP 可达性晋升与自动回退、网关/ARP 优先多端口扫描、128KB/64KB 分块流式断点续传（最多 3 次重试）与落盘全量 SHA-256 校验",
+    "Android targetSdk = 37 局域网权限与保活修复：补齐 android.permission.ACCESS_LOCAL_NETWORK 本地网络保护声明与动态授权自动重扫，解决新版内核多播 EPERM 与局域网拦截；互传启动即绑定 PhotoTransferForegroundService + WakeLock + WifiLock + MulticastLock 保活，排除移动数据/VPN 虚拟网卡误判，收图写入 Pictures/LuckyPhoto 实时刷新图库并新增「连拍快发(3张)」",
+    "颜色反转三档模式（65:24 / ULTRA_WIDE_FRAME / 全画幅）导出自检、LPR2 3D 立体树莫奈二维码编解码闭环与 Windows 电脑版启动防重入保护；彻底重构电脑版自动更新器（多源清单回退、代理/直连 TLS 兼容、HTTP Range 断点续传、本地 SHA-256 强校验、进程退出解锁后原子替换便携包并自动重启拉起）；夸克网盘备用链接：https://pan.quark.cn/s/3dfb60c6ad17?pwd=rSmt（提取码：rSmt）"
   ],
-  "sha256": "7f8a94d2043c2d90424fe4eddaa9a7afed8a19455e277a6f26e7f0fc8f3ea76d",
+  "sha256": "fc7afc5e0323471c4756448e2a12696b943ec01538d8ce62da69bafe65e60ed6",
   "history": [
+    {
+      "versionCode": 51,
+      "versionName": "1.0.9.8.8",
+      "releaseDate": "2026-12-22",
+      "changelog": [
+        "LocalSend v2.1 协议深度对齐与双端双向实测闭环（Android ↔ Windows）：单端口（默认 53317，冲突自动退避 53318..53330）支持 HTTP+HTTPS 双协议自动探测与自签名 X.509 证书 DER SHA-256 指纹校验；新增多候选网卡 HTTP 可达性晋升与自动回退、网关/ARP 优先多端口扫描、128KB/64KB 分块流式断点续传（最多 3 次重试）与落盘全量 SHA-256 校验",
+        "Android targetSdk = 37 局域网权限与保活修复：补齐 android.permission.ACCESS_LOCAL_NETWORK 本地网络保护声明与动态授权自动重扫，解决新版内核多播 EPERM 与局域网拦截；互传启动即绑定 PhotoTransferForegroundService + WakeLock + WifiLock + MulticastLock 保活，排除移动数据/VPN 虚拟网卡误判，收图写入 Pictures/LuckyPhoto 实时刷新图库并新增「连拍快发(3张)」",
+        "颜色反转三档模式（65:24 / ULTRA_WIDE_FRAME / 全画幅）导出自检、LPR2 3D 立体树莫奈二维码编解码闭环与 Windows 电脑版启动防重入保护；彻底重构电脑版自动更新器（多源清单回退、代理/直连 TLS 兼容、HTTP Range 断点续传、本地 SHA-256 强校验、进程退出解锁后原子替换便携包并自动重启拉起）；夸克网盘备用链接：https://pan.quark.cn/s/3dfb60c6ad17?pwd=rSmt（提取码：rSmt）"
+      ]
+    },
     {
       "versionCode": 50,
       "versionName": "1.0.9.8.7",
@@ -310,16 +321,16 @@
       ]
     }
   ],
-  "windowsVersionCode": 50,
-  "windowsVersionName": "1.0.9.8.7",
-  "windowsUrl": "https://github.com/ZhangLucky-hash/Lucky-photo-releases/releases/download/v1.0.9.8.7/LuckyPhoto-Windows-1.0.9.8.7-Portable.zip",
-  "windowsSha256": "7c00d6c9e1b0c7c94aa32b2742c69c75d43308cf8c0d27fee3d4173d6f3979eb",
-  "windowsSizeBytes": 271393597,
-  "windowsPortableUrl": "https://github.com/ZhangLucky-hash/Lucky-photo-releases/releases/download/v1.0.9.8.7/LuckyPhoto-Windows-1.0.9.8.7-Portable.zip",
-  "windowsPortableSha256": "7c00d6c9e1b0c7c94aa32b2742c69c75d43308cf8c0d27fee3d4173d6f3979eb",
-  "windowsPortableSizeBytes": 271393597,
+  "windowsVersionCode": 51,
+  "windowsVersionName": "1.0.9.8.8",
+  "windowsUrl": "https://github.com/ZhangLucky-hash/Lucky-photo-releases/releases/download/v1.0.9.8.8/LuckyPhoto-Windows-1.0.9.8.8-Portable.zip",
+  "windowsSha256": "1b3741770f99254f8ef265747761648722d0a67facbbf05e05b396d50dd483f1",
+  "windowsSizeBytes": 269633696,
+  "windowsPortableUrl": "https://github.com/ZhangLucky-hash/Lucky-photo-releases/releases/download/v1.0.9.8.8/LuckyPhoto-Windows-1.0.9.8.8-Portable.zip",
+  "windowsPortableSha256": "1b3741770f99254f8ef265747761648722d0a67facbbf05e05b396d50dd483f1",
+  "windowsPortableSizeBytes": 269633696,
   "windowsChangelog": [
-    "1:1 复刻 LocalSend Protocol v2.1 双端互传引擎（Windows ↔ Android）：UDP 多播 224.0.0.167:53317 绑定全部真实私网网卡（过滤 VMware/WSL/Clash/TUN/回环），支持双向 HTTP /register、并发 /24 局域网扫描、手动 IP/配对码/LPX1 直连及 HTTP/自签名 HTTPS 指纹校验",
-    "启动自动检测 Windows 防火墙 TCP/UDP 53317 入站规则与公用网络状态，新增「一键放行 53317 防火墙」按钮；采用 prepare-upload → 单连接 128KB/64KB 真流式上传与实时流式 SHA-256 校验（防超时、防大图 OOM），支持 3 次重试、取消传输与全阶段诊断日志；夸克网盘备用：https://pan.quark.cn/s/3dfb60c6ad17?pwd=rSmt（提取码：rSmt）"
+    "LocalSend v2.1 双端互传深度修复（Windows ↔ Android 实测闭环）：单端口支持 HTTP+HTTPS 双协议探测与 RSA-2048 自签名证书 DER SHA-256 指纹校验；新增网关/ARP 优先多端口（53317..53322）扫描、多网卡可达性晋升与自动回退、128KB/64KB 分块流式断点续传（最多 3 次重试）及接收确认弹窗强化",
+    "全面重构电脑版自动更新器与启动保护：多源清单回退（Raw / Contents API / Latest Release）、代理与直连 TLS 自动切换、HTTP Range 断点续传、本地 SHA-256 强校验、旧进程退出解锁后原子替换便携包并自动重启拉起，完整保留颜色反转三档导出自检与 LPR2 3D 立体树二维码闭环；夸克网盘备用链接：https://pan.quark.cn/s/3dfb60c6ad17?pwd=rSmt（提取码：rSmt）"
   ]
 }
