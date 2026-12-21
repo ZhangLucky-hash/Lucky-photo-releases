@@ -1,14 +1,24 @@
 {
-  "versionCode": 47,
-  "versionName": "1.0.9.8.4",
-  "apkUrl": "https://github.com/ZhangLucky-hash/Lucky-photo-releases/releases/download/v1.0.9.8.4/LuckyPhoto-v1.0.9.8.4.apk",
+  "versionCode": 48,
+  "versionName": "1.0.9.8.5",
+  "apkUrl": "https://github.com/ZhangLucky-hash/Lucky-photo-releases/releases/download/v1.0.9.8.5/LuckyPhoto-v1.0.9.8.5.apk",
   "changelog": [
-    "统一选择素材页（InAppMediaPickerSheet）新增图库同款类型/参数角标：直接复用 MediaFormatHelper.quickGridBadge 与 PhotoItem.isMotionPhoto，在缩略图右下角显示 LIVE 实况图标徽章、RAW/DNG 琥珀色徽章、视频播放时长（如 0:14）及 GIF/HEIF 等轻量化角标；多选模式保留右上角选中序号/勾选态",
-    "新增顶部筛选芯片（全部 / 实况照片 / RAW / 视频）及横屏折叠屏式双栏选图布局（左侧 146.dp 相册列表 + 右侧多列网格 + 紧凑底部已选托盘，fillMaxHeight 0.94f 杜绝挤缩与遮挡）",
-    "完整保留全层级横屏画布优先布局、IS-Net FP16 离线主体破框、OobHistoryStore 持久化步骤记忆与 AI 涂抹识别；夸克网盘备用链接：https://pan.quark.cn/s/3dfb60c6ad17?pwd=rSmt（提取码：rSmt）"
+    "全新上线「双轨极速互传」（Android ↔ Windows 协议完全对齐 LP-XFER-1）：第一轨通过 UDP 节流退避广播 + Android NSD/mDNS 自动发现同网段设备，本地 HTTP 分块流式传输支持断点续传、SHA-256 秒传去重、原图零重编码直写 MediaStore（完整保留 EXIF 与独立相册/按日期落盘选项）及 sidecar 扩展元数据预留",
+    "第二轨无网/AP 隔离兜底与安全边界：每次进入生成 4 位设备码（LP-XXXX），接收端强制弹窗人工确认后才签发临时会话 Token，退出或空闲 5 分钟自动释放端口并销毁凭证；8 秒未发现对端自动弹出「开启/连接热点引导 + LPX1 快连码直连 + 系统分享 (Quick Share)」三层兜底",
+    "Android 端新增横屏双栏互传布局与前台保活服务（ForegroundService + 通知栏实时进度 + WifiLock/WakeLock 防息屏断连）；同步 Windows 端 v1.0.9.8.5；夸克网盘备用链接：https://pan.quark.cn/s/3dfb60c6ad17?pwd=rSmt（提取码：rSmt）"
   ],
-  "sha256": "c5509558ba902424a8bf51f11343a8ac413e719b58efc81dbbb85944353f7bef",
+  "sha256": "4b69e8dae78365da1214b63f8d560e718e205bec97985911fb43e06a0c6d39b2",
   "history": [
+    {
+      "versionCode": 48,
+      "versionName": "1.0.9.8.5",
+      "releaseDate": "2026-12-21",
+      "changelog": [
+        "全新上线「双轨极速互传」（Android ↔ Windows 协议完全对齐 LP-XFER-1）：第一轨通过 UDP 节流退避广播 + Android NSD/mDNS 自动发现同网段设备，本地 HTTP 分块流式传输支持断点续传、SHA-256 秒传去重、原图零重编码直写 MediaStore（完整保留 EXIF 与独立相册/按日期落盘选项）及 sidecar 扩展元数据预留",
+        "第二轨无网/AP 隔离兜底与安全边界：每次进入生成 4 位设备码（LP-XXXX），接收端强制弹窗人工确认后才签发临时会话 Token，退出或空闲 5 分钟自动释放端口并销毁凭证；8 秒未发现对端自动弹出「开启/连接热点引导 + LPX1 快连码直连 + 系统分享 (Quick Share)」三层兜底",
+        "Android 端新增横屏双栏互传布局与前台保活服务（ForegroundService + 通知栏实时进度 + WifiLock/WakeLock 防息屏断连）；同步 Windows 端 v1.0.9.8.5；夸克网盘备用链接：https://pan.quark.cn/s/3dfb60c6ad17?pwd=rSmt（提取码：rSmt）"
+      ]
+    },
     {
       "versionCode": 47,
       "versionName": "1.0.9.8.4",
@@ -280,14 +290,16 @@
       ]
     }
   ],
-  "windowsVersionCode": 47,
-  "windowsVersionName": "1.0.9.8.4",
-  "windowsUrl": "https://github.com/ZhangLucky-hash/Lucky-photo-releases/releases/download/v1.0.9.8.4/LuckyPhoto-Windows-1.0.9.8.4.exe",
-  "windowsSha256": "41e9bca0ceffd762291c64eee4fb6c67116d70042fa2170bbfac92dd562a5bf2",
-  "windowsSizeBytes": 231784000,
+  "windowsVersionCode": 48,
+  "windowsVersionName": "1.0.9.8.5",
+  "windowsUrl": "https://github.com/ZhangLucky-hash/Lucky-photo-releases/releases/download/v1.0.9.8.5/LuckyPhoto-Windows-1.0.9.8.5-Portable.zip",
+  "windowsSha256": "3fdf10c2435323cccf7fc877b52f7d7369228d4d2027586061eefd66070c2efa",
+  "windowsSizeBytes": 271367220,
+  "windowsPortableUrl": "https://github.com/ZhangLucky-hash/Lucky-photo-releases/releases/download/v1.0.9.8.5/LuckyPhoto-Windows-1.0.9.8.5-Portable.zip",
+  "windowsPortableSha256": "3fdf10c2435323cccf7fc877b52f7d7369228d4d2027586061eefd66070c2efa",
+  "windowsPortableSizeBytes": 271367220,
   "windowsChangelog": [
-    "Material Design 3 + 莫奈动态取色全量重做：影像 / 合集 / 创作 / 我的 四大主导航、暗色/亮色自适应圆角卡片、打开图片自动提取莫奈主题色",
-    "创作工坊右置紧凑双列竖轨（画布贴边最大化）：节点可开关/上移/下移排序的非破坏性编辑栈（曝光/高光阴影/色温色调/自然饱和/3点RGB曲线/自动白平衡/锐化/结构/清晰度/HDR/景深虚化/粗粒胶片/裁剪旋转畸变/EXIF编辑/OPPO与自定义水印/连拍批量同步配方）",
-    "内置 IS-Net FP16 离线主体破框 v2、65:24 / ULTRA_WIDE_FRAME / 全画幅反转快门（机械快门 WAV 音效 + 显影脉冲 + MP4/GIF/JPEG + Live 动静分离抽帧 + 3/4格连拍条 + 图片快闪）、离线路人消除（放大镜预览 + 撤销/重做）、12/24/36 虚拟胶卷盒与足迹看板、LPR2 3D 旋转树底图融合二维码（360°旋转/90°俯视扫码）、27 版内置更新日志与 SHA-256 去重同步；夸克网盘备用：https://pan.quark.cn/s/3dfb60c6ad17?pwd=rSmt（提取码：rSmt）"
+    "全新上线「双轨极速互传」（Windows ↔ Android 协议完全对齐 LP-XFER-1）：同网段 UDP 节流广播自动发现 + 本地 HTTP 分块断点续传与 SHA-256 秒传去重（原图无损直写保留 EXIF 与 sidecar 元数据）；端口 48291–48320 自动递增回退 + 公用网络防火墙温和提醒；8 秒超时自动提供「一键开启 Windows 移动热点 / LPX1 扫码快连 / 系统分享」三层兜底，退出或空闲 5 分钟自动释放端口并作废会话 Token",
+    "同步包含 LRC 深度平替（白/黑场、自然饱和度、白平衡吸管与预设、RGB/R/G/B 自由单调曲线、8 档 HSL、三色轮分级、边缘蒙版锐化、去紫绿边、自动拉直、命名快照与虚拟副本）、多图层布尔蒙版栈（画布拖拽手柄）与 IS-Net 懒加载 + 1080px 代理提速；夸克网盘备用：https://pan.quark.cn/s/3dfb60c6ad17?pwd=rSmt（提取码：rSmt）"
   ]
 }
