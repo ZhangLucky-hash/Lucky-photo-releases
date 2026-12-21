@@ -1,14 +1,24 @@
 {
-  "versionCode": 48,
-  "versionName": "1.0.9.8.5",
-  "apkUrl": "https://github.com/ZhangLucky-hash/Lucky-photo-releases/releases/download/v1.0.9.8.5/LuckyPhoto-v1.0.9.8.5.apk",
+  "versionCode": 49,
+  "versionName": "1.0.9.8.6",
+  "apkUrl": "https://github.com/ZhangLucky-hash/Lucky-photo-releases/releases/download/v1.0.9.8.6/LuckyPhoto-v1.0.9.8.6.apk",
   "changelog": [
-    "全新上线「双轨极速互传」（Android ↔ Windows 协议完全对齐 LP-XFER-1）：第一轨通过 UDP 节流退避广播 + Android NSD/mDNS 自动发现同网段设备，本地 HTTP 分块流式传输支持断点续传、SHA-256 秒传去重、原图零重编码直写 MediaStore（完整保留 EXIF 与独立相册/按日期落盘选项）及 sidecar 扩展元数据预留",
-    "第二轨无网/AP 隔离兜底与安全边界：每次进入生成 4 位设备码（LP-XXXX），接收端强制弹窗人工确认后才签发临时会话 Token，退出或空闲 5 分钟自动释放端口并销毁凭证；8 秒未发现对端自动弹出「开启/连接热点引导 + LPX1 快连码直连 + 系统分享 (Quick Share)」三层兜底",
-    "Android 端新增横屏双栏互传布局与前台保活服务（ForegroundService + 通知栏实时进度 + WifiLock/WakeLock 防息屏断连）；同步 Windows 端 v1.0.9.8.5；夸克网盘备用链接：https://pan.quark.cn/s/3dfb60c6ad17?pwd=rSmt（提取码：rSmt）"
+    "双端互联（Android ↔ Windows）稳定性深度修复：强制绕过系统代理/Clash（Proxy.NO_PROXY / ProxyHandler({})）防止劫持局域网 HTTP 传输；精准过滤 VMware/WSL/Hyper-V/Clash TUN/蜂窝 rmnet 等虚拟网卡，优先绑定真实 Wi-Fi/热点 IP 并向每个真实子网定向广播",
+    "Android 端新增 WifiManager.MulticastLock 防止 Wi-Fi 芯片丢弃 UDP 广播包，并将互传服务启动全量迁至 Dispatchers.IO 消除主线程阻塞",
+    "双端统一新增 /api/v1/ping 4 秒心跳保活、指数退避自动重连（1s→2s→4s→8s）、5 态连接状态机与实时连接诊断日志面板（含目标 IP:端口、RTT 与具体异常码）；夸克网盘备用链接：https://pan.quark.cn/s/3dfb60c6ad17?pwd=rSmt（提取码：rSmt）"
   ],
-  "sha256": "4b69e8dae78365da1214b63f8d560e718e205bec97985911fb43e06a0c6d39b2",
+  "sha256": "e5521f36765e883f70cda9402d11e10c2cd47de1dbb85e5d15e9c52c136a5604",
   "history": [
+    {
+      "versionCode": 49,
+      "versionName": "1.0.9.8.6",
+      "releaseDate": "2026-12-21",
+      "changelog": [
+        "双端互联（Android ↔ Windows）稳定性深度修复：强制绕过系统代理/Clash（Proxy.NO_PROXY / ProxyHandler({})）防止劫持局域网 HTTP 传输；精准过滤 VMware/WSL/Hyper-V/Clash TUN/蜂窝 rmnet 等虚拟网卡，优先绑定真实 Wi-Fi/热点 IP 并向每个真实子网定向广播",
+        "Android 端新增 WifiManager.MulticastLock 防止 Wi-Fi 芯片丢弃 UDP 广播包，并将互传服务启动全量迁至 Dispatchers.IO 消除主线程阻塞",
+        "双端统一新增 /api/v1/ping 4 秒心跳保活、指数退避自动重连（1s→2s→4s→8s）、5 态连接状态机与实时连接诊断日志面板（含目标 IP:端口、RTT 与具体异常码）；夸克网盘备用链接：https://pan.quark.cn/s/3dfb60c6ad17?pwd=rSmt（提取码：rSmt）"
+      ]
+    },
     {
       "versionCode": 48,
       "versionName": "1.0.9.8.5",
@@ -290,16 +300,16 @@
       ]
     }
   ],
-  "windowsVersionCode": 48,
-  "windowsVersionName": "1.0.9.8.5",
-  "windowsUrl": "https://github.com/ZhangLucky-hash/Lucky-photo-releases/releases/download/v1.0.9.8.5/LuckyPhoto-Windows-1.0.9.8.5-Portable.zip",
-  "windowsSha256": "3fdf10c2435323cccf7fc877b52f7d7369228d4d2027586061eefd66070c2efa",
-  "windowsSizeBytes": 271367220,
-  "windowsPortableUrl": "https://github.com/ZhangLucky-hash/Lucky-photo-releases/releases/download/v1.0.9.8.5/LuckyPhoto-Windows-1.0.9.8.5-Portable.zip",
-  "windowsPortableSha256": "3fdf10c2435323cccf7fc877b52f7d7369228d4d2027586061eefd66070c2efa",
-  "windowsPortableSizeBytes": 271367220,
+  "windowsVersionCode": 49,
+  "windowsVersionName": "1.0.9.8.6",
+  "windowsUrl": "https://github.com/ZhangLucky-hash/Lucky-photo-releases/releases/download/v1.0.9.8.6/LuckyPhoto-Windows-1.0.9.8.6-Portable.zip",
+  "windowsSha256": "88090b900246a85bd4ab9f3c47429d49adb2c6427dca65ba2c87ac16ed563a09",
+  "windowsSizeBytes": 271375286,
+  "windowsPortableUrl": "https://github.com/ZhangLucky-hash/Lucky-photo-releases/releases/download/v1.0.9.8.6/LuckyPhoto-Windows-1.0.9.8.6-Portable.zip",
+  "windowsPortableSha256": "88090b900246a85bd4ab9f3c47429d49adb2c6427dca65ba2c87ac16ed563a09",
+  "windowsPortableSizeBytes": 271375286,
   "windowsChangelog": [
-    "全新上线「双轨极速互传」（Windows ↔ Android 协议完全对齐 LP-XFER-1）：同网段 UDP 节流广播自动发现 + 本地 HTTP 分块断点续传与 SHA-256 秒传去重（原图无损直写保留 EXIF 与 sidecar 元数据）；端口 48291–48320 自动递增回退 + 公用网络防火墙温和提醒；8 秒超时自动提供「一键开启 Windows 移动热点 / LPX1 扫码快连 / 系统分享」三层兜底，退出或空闲 5 分钟自动释放端口并作废会话 Token",
-    "同步包含 LRC 深度平替（白/黑场、自然饱和度、白平衡吸管与预设、RGB/R/G/B 自由单调曲线、8 档 HSL、三色轮分级、边缘蒙版锐化、去紫绿边、自动拉直、命名快照与虚拟副本）、多图层布尔蒙版栈（画布拖拽手柄）与 IS-Net 懒加载 + 1080px 代理提速；夸克网盘备用：https://pan.quark.cn/s/3dfb60c6ad17?pwd=rSmt（提取码：rSmt）"
+    "双端互联（Windows ↔ Android）稳定性深度修复：强制绕过 Windows 系统代理/Clash（ProxyHandler({})）防止劫持局域网 HTTP 传输；原生 ipconfig 毫秒级过滤 VMware/WSL/Hyper-V/Clash TUN 等虚拟网卡，优先锁定真实 Wi-Fi/热点 IP 并向每个真实子网定向广播",
+    "新增 /api/v1/ping 4 秒心跳保活、指数退避自动重连（1s→2s→4s→8s）、5 态连接状态机与实时连接诊断日志面板（含目标 IP:端口、RTT 与具体异常码），并完整保留 LRC 深度平替、多图层布尔蒙版栈、IS-Net 懒加载与 1080px 代理提速；夸克网盘备用：https://pan.quark.cn/s/3dfb60c6ad17?pwd=rSmt（提取码：rSmt）"
   ]
 }
