@@ -1,4 +1,6 @@
 Lucky Photo 是一款跨平台（Android & Windows）的现代图库与专业影像创作工作台，采用 Material Design 3 与莫奈动态取色设计，主打“本地离线优先、全功能修图与差异化胶片/AI 玩法”。相比普通相册和常规修图软件（如 Lightroom Classic 或单一滤镜 App），它把离线 AI 主体剥离、电影胶片仪式感、36 项仿 Snapseed 全量修图以及可分享的 3D 配方码放进了同一套工作台里。
+展示地址：https://github.com/ZhangLucky-hash/Lucky-photo-releases/releases
+
 1. 主体破框 v2（Out-of-Bounds v2 · 离线 AI 分割）
  * 本地高精度抠图：内置 isnet-general-use-fp16.onnx 离线模型，无需联网上传隐私照片即可精准抠出主体。
  * 严格 1:1 像素对齐裁背景：锁定原图比例不放大主体，支持四边独立裁切与自定义画布/内框尺寸。
